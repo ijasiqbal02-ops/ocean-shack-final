@@ -16,12 +16,12 @@ app.use(express.json());
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Routes
-const customerRoutes = require('./routes/customerRoutes');
-const orderRoutes = require('./routes/orderRoutes');
-const menuRoutes = require('./routes/menuRoutes');
-const adminRoutes = require('./routes/adminRoutes');
-const uploadRoutes = require('./routes/uploadRoutes');
-const ownerRoutes = require('./routes/ownerRoutes');
+const customerRoutes = require('./routes/customerRoutes.js');
+const orderRoutes = require('./routes/orderRoutes.js');
+const menuRoutes = require('./routes/menuRoutes.js');
+const adminRoutes = require('./routes/adminRoutes.js');
+const uploadRoutes = require('./routes/uploadRoutes.js');
+const ownerRoutes = require('./routes/ownerRoutes.js');
 
 app.use('/api/customers', customerRoutes);
 app.use('/api/orders', orderRoutes);
